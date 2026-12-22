@@ -58,9 +58,9 @@ class RAGSearch:
             )
 
         self.llm = ChatGroq(
-        model="llama-3.1-8b-instant",
-        api_key=SecretStr(groq_api_key)
-      )
+            model=llm_model,
+            api_key=SecretStr(groq_api_key)
+        )
 
         print(
             f"[INFO] Groq model: {llm_model}"

@@ -1,0 +1,11 @@
+# Backend API dependencies (on top of the existing requirements.txt at repo root,
+# which still covers the core RAG engine: langchain, faiss-cpu, sentence-transformers,
+# langchain-groq, python-dotenv, pypdf/pymupdf, chromadb placeholder).
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+pydantic-settings>=2.4
+python-multipart>=0.0.9
+pytest>=8.0
+pytest-mock>=3.14
+httpx>=0.27
