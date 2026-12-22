@@ -14,8 +14,10 @@ This project demonstrates how to build a complete RAG (Retrieval-Augmented Gener
 6. Uses an LLM to generate accurate answers from retrieved documents
 
 ---
-<img width="1917" height="1091" alt="image" src="https://github.com/user-attachments/assets/918d5e14-d792-405e-b467-d4c47f6abcdd" />
+<img width="1918" height="975" alt="image" src="https://github.com/user-attachments/assets/add7ad3d-9d21-4db0-a319-5212fd718bec" />
+
 <img width="1918" height="983" alt="image" src="https://github.com/user-attachments/assets/ebe9b9d3-32b1-411b-bcf1-bd9e39339d8a" />
+
 <img width="1917" height="975" alt="image" src="https://github.com/user-attachments/assets/99b16aa8-5cea-459e-b023-abafd3143a7d" />
 
 
